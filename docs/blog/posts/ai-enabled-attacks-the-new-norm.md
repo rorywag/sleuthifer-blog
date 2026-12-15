@@ -10,11 +10,11 @@ description: >-
 
 # AI-enabled attacks are the new norm: what leaders need to plan for
 
-Gee whiz, what a week last week was. Patch Tuesday gave us NemesIIS, a nasty flaw in Microsoft's web server software and by Thursday it had a sequel. If you were one of the people patching or responding to it all, I hope you've caught up on sleep and that someone has at least bought you a coffee.
+Gee whizzzz, what a week last week was. Patch Tuesday gave us NemesIIS, a nasty logic flaw in Microsoft's web server software and by Thursday it had a sequel. If you were one of the people patching or responding to it all, I hope you've caught up on sleep and that someone has at least bought you a coffee.
 
-I guess it comes with the territory, but I've been thinking a lot lately about how security gets valued and weeks like that one only add to it. Cyber security has often been treated as a cost centre and we can see why... It doesn't necessarily bring in revenue and when it's doing its job the result is that nothing happens, which is hard to put a value on. It's also the cost centre that stops a cyber attack from turning into an "unplanned cost centre" of its own, where the bill includes downtime and however long the recovery takes.
+I guess it comes with the territory, but I've been thinking a lot lately about how security gets valued and weeks like that one only add to it. Cyber security has often been treated as a cost centre and we can see why... It doesn't necessarily bring in revenue and when it's doing its job, the result is that nothing happens, which is hard to put a value on. It's also the cost centre that stops a cyber attack from turning into an "unplanned cost centre" of its own, where the bill includes downtime and however long the recovery takes.
 
-AI has cut down the time you get to act, so budget decisions and technical decisions overlap a lot more than they used to. I've written this for the people making either one.
+We are now seeing that AI has cut down the time you get to act, so budget decisions and technical decisions overlap a lot more than they used to. I've written this for the people making either one.
 
 <!-- more -->
 
@@ -24,7 +24,7 @@ When I say AI attacks, I mostly mean attackers using AI to do things they were a
 
 In May, Google reported the first zero-day exploit it had seen an attacker use that it believed was developed with AI. Microsoft's 2026 Digital Defense Report puts the median time from a vulnerability being discovered in the wild to being weaponised at well under a day. Here in New Zealand, the NCSC has warned that frontier AI raises the risk from known vulnerabilities and legacy systems and describes the result as a "vulnerability storm".
 
-That same NCSC advice written for government agencies  says they don't need the most advanced AI models to stay protected, because readiness comes from applying the mitigations we already have. I find that reassuring because it means most of the work is stuff your teams already know how to do and what they need is the time and backing to do it faster.
+That same NCSC advice written for government agencies says businesses don't need the most advanced AI models to stay protected, because readiness comes from applying the mitigations we already have. I find that reassuring because it means most of the work is stuff your teams already know how to do and what they need is the time and backing to do it faster.
 
 ## Why the edge worries me more than phishing
 
@@ -40,7 +40,7 @@ Verizon's 2026 Data Breach Investigations Report has vulnerability exploitation 
 
 Regular patching still has to happen, and the numbers say we're getting slower at it. Verizon found the median time to fully patch had gone from 32 days to 43, and only 26% of the vulnerabilities on CISA's known exploited list had been fully remediated, down from 38%. It's an easy place to end up, because every patch competes with uptime and a team that already has a full week.
 
-In my role as an incident responder I understand that the constant wave of new vulnerabilities to patch is tough and it's just one area of the "IT cost centre" that needs attention amongst many others.
+In my role I understand that the constant wave of new vulnerabilities to patch is tough and it's just one area of the "cost centre" that needs attention amongst many others.
 
 A monthly cycle can't keep up with an exploit that turns up within a day so you also need an emergency process that's been agreed before you need it. Microsoft recommends fixing newly identified vulnerabilities on internet-facing and identity systems within 72 hours, and that's a sensible target to plan around.
 
@@ -57,11 +57,11 @@ The trap is calling it done once the patch is on because patching won't remove a
 
 ## The logs that get left out
 
-Most edge appliances can't run an EDR agent, so the device's own logs are often the only record of what happened on it. They're also some of the first logs to be left out of the SIEM, which is where your logs get collected and alerted on, because firewalls, VPN gateways and other internet-facing appliances tend to be noisy and ingestion is usually billed by volume. That's an understandable call when you're looking at the monthly bill and the gap tends to show up during an incident, when everyone wants to know how the attacker got in and there's no logging to answer it or you have to go through the process of accessing it and manually pulling the logs.
+Most edge appliances can't run an EDR agent, so the device's own logs are often the only record of what happened on it. They're also some of the first logs to be left out of the SIEM, which is where your logs get collected and alerted on, because firewalls, VPN gateways and other internet-facing appliances tend to be noisy and ingestion is usually billed by volume. That's an understandable call when you're looking at the monthly bill but the gap tends to show up during an incident, when everyone wants to know how the attacker got in and there's no logging to answer it or you have to go through the process of accessing it and manually pulling the logs.
 
 The Australian Cyber Security Centre's guidance on priority logs, which our own NCSC put its name to, lists network device logs second, straight after EDR. It also advises against using a SIEM to hold every log you have, so you don't need to pay top rate for everything. Send the events with direct detection value to the SIEM and keep the high-volume traffic logs somewhere cheaper.
 
-In Microsoft Sentinel that split is the analytics tier and the data lake tier. It's easy to assume that logs in the lake are covered, but Microsoft's documentation says analytics rules and custom detections don't run on data held only in the lake, so those logs won't raise an alert by themselves. KQL jobs can query the lake on a schedule but no more often than daily, and summary rules can get that down to every 20 minutes. Neither is real time, so things like admin logins and configuration changes belong in the analytics tier from the start.
+In Microsoft Sentinel that split is the analytics tier and the data lake tier. It's easy to assume that logs in the lake are covered by detections, but Microsoft's documentation says analytics rules and custom detections don't run on data held only in the lake, so those logs won't raise an alert by themselves. KQL jobs can query the lake on a schedule but no more often than daily, and summary rules can get that down to every 20 minutes. Neither is real time, so things like admin logins and configuration changes belong in the analytics tier from the start.
 
 Once the logs are coming in they need detections applied to them and for internet-facing systems I'd start with these, although they're only a couple of examples and it's worth working with your internal security teams or partners to identify the best approach:
 
