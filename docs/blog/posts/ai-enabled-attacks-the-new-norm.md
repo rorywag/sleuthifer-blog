@@ -100,8 +100,6 @@ Most of what's in this post isn't new and your teams have probably been asking f
 
 If you only do one thing after reading this, get a list of everything you have facing the internet and work out who would patch each system and how you'd know if someone got in. The gaps you find will give you something solid to take into a budget conversation. Fixing them will cost money, but it's a cost you get to plan for, and that's a much easier conversation than explaining the "unplanned cost centre" after an incident.
 
-If you spot something here I need to correct, or you've seen it play out differently, send me a message.
-
 ## References
 
 **Government guidance**
