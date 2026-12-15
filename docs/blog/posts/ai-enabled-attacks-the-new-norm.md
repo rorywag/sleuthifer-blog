@@ -46,7 +46,8 @@ A monthly cycle can't keep up with an exploit that turns up within a day so you 
 
 NemesIIS showed us this month that even 72 hours can be too slow. Microsoft released the fix for this critical flaw in IIS and ASP.NET on 8 December and BleepingComputer reported that attackers were exploiting it at scale within hours. Two days later, Huntress had counted 3,247 affected servers across roughly 2,945 organisations. Huntress also pointed out that Microsoft had seen attackers using the AI framework called ARTEX to tie together the scanning, the exploitation and whatever they did after getting in.
 
-![Line chart of the running total of NemesIIS-affected servers seen by Huntress, climbing from 532 in the first day to 3,247 by 51 hours and 3,395 by day four, with most hit before the 72-hour patching target.](../../.gitbook/assets/nemesiis-affected-servers.png)
+![Line chart of the running total of NemesIIS-affected servers seen by Huntress, climbing from 532 in the first day to 3,247 by 51 hours and 3,395 by day four, with most hit before the 72-hour patching target.](../../.gitbook/assets/nemesiis-affected-servers-light.png#only-light)
+![Line chart of the running total of NemesIIS-affected servers seen by Huntress, climbing from 532 in the first day to 3,247 by 51 hours and 3,395 by day four, with most hit before the 72-hour patching target.](../../.gitbook/assets/nemesiis-affected-servers.png#only-dark)
 
 To move that quickly, someone has to own watching vendor advisories and NCSC alerts, and someone has to have the authority to take an internet-facing web server offline without waiting for a meeting. Please do still follow your processes, but if you don't have one for this or it's likely to respond slower than the attackers, it might be time to improve it.
 
